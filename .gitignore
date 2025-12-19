@@ -1,0 +1,7 @@
+.venv/
+.idea/
+__pycache__/
+
+
+00-new-plan-lite.txt
+readme.txt
